@@ -31,7 +31,7 @@ One question per file:
 # /// script
 # requires-python = ">=3.12,<3.13"
 # dependencies = [
-#   "weather-skills-core @ git+https://github.com/rhiza-research/weather-skills-core",
+#   "weather-skills-core>=0.4.2",
 # ]
 # ///
 """Smooth a gridded Zarr over a lat/lon box and date range."""
